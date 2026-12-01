@@ -257,7 +257,7 @@ def source_notes(meta: dict) -> None:
 
 def main() -> None:
     st.set_page_config(page_title="Sarawak District Opportunity Atlas", page_icon="🗺️", layout="wide",
-                       initial_sidebar_state="expanded")
+                       initial_sidebar_state="auto")
     st.html(STYLE)
     with st.sidebar:
         st.header("Sarawak atlas")

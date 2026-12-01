@@ -2,6 +2,8 @@
 
 **Geospatial market and infrastructure gap analysis for 45 administrative districts across 12 divisions.**
 
+[Open the live dashboard](https://sarawak-district-opportunity-atlas.streamlit.app/)
+
 An interactive Streamlit dashboard for retail expansion teams, telecommunications planners and public agencies. It combines district demand, basic utility access and a business establishment proxy into a transparent screening index.
 
 ![Animated Streamlit map preview showing opportunity scores, economic tiers and utility deficits](assets/atlas-preview.gif)
