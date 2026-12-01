@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.vendor/
+.tmp/
+data/raw/
+data/processed/boundaries_current.geojson
+.streamlit/secrets.toml

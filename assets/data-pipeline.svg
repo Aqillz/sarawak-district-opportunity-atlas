@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 232" role="img" aria-labelledby="title description">
+  <title id="title">Sarawak District Opportunity Atlas data pipeline</title>
+  <desc id="description">Published feeds are validated against the district roster, modelled, and saved for the Streamlit dashboard.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#398f82"/>
+    </marker>
+  </defs>
+  <rect width="1060" height="232" rx="20" fill="#eef5f6"/>
+  <g fill="#ffffff" stroke="#bdd5db">
+    <rect x="24" y="24" width="229" height="184" rx="12"/>
+    <rect x="285" y="24" width="229" height="184" rx="12"/>
+    <rect x="546" y="24" width="229" height="184" rx="12"/>
+    <rect x="807" y="24" width="229" height="184" rx="12"/>
+  </g>
+  <g fill="none" stroke="#398f82" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M258 116H279"/>
+    <path d="M519 116H540"/>
+    <path d="M780 116H801"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#123d50">
+    <text x="42" y="65">Published sources</text>
+    <text x="303" y="65">District validation</text>
+    <text x="564" y="65">Analysis and scoring</text>
+    <text x="825" y="65">Streamlit dashboard</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="#365462">
+    <text x="42" y="106">Population and surveys<tspan x="42" dy="27">Areas and establishments</tspan><tspan x="42" dy="27">District geometries</tspan></text>
+    <text x="303" y="106">45-district crosswalk<tspan x="303" dy="27">Vintage checks and joins</tspan><tspan x="303" dy="27">Flagged median estimates</tspan></text>
+    <text x="564" y="106">PCA and K-means<tspan x="564" dy="27">Moran’s I and diagnostics</tspan><tspan x="564" dy="27">Opportunity index</tspan></text>
+    <text x="825" y="106">Map and district ranks<tspan x="825" dy="27">Industry weight simulator</tspan><tspan x="825" dy="27">District comparison and CSV</tspan></text>
+  </g>
+</svg>

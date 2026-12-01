@@ -1,0 +1,8 @@
+.git
+.venv
+.vendor
+.tmp
+**/__pycache__
+data/raw
+data/processed/boundaries_current.geojson
+.streamlit/secrets.toml
